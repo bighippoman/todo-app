@@ -1,0 +1,17 @@
+{
+  "name": "To-Do App",
+  "short_name": "Tasks",
+  "description": "A small, fast task list for everyday planning.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f6",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
